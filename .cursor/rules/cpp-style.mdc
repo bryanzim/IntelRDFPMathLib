@@ -12,6 +12,7 @@ Follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide
 - Brace every `if`, `else`, `for`, `while`, and `do` body, including a single statement. Leave an `if` unbraced when a surrounding `#else` supplies the other branch, as in the `IEEE_ROUND_NEAREST` rounding paths.
 - Types, functions, and enums are `PascalCase`. Enumerators and constants are `kPascalCase`. Variables and parameters are `snake_case`. Class data members end in `_`. Namespaces are lowercase. Macros are `UPPER_SNAKE`.
 - Prefer `using` over `typedef`, `nullptr` over `NULL`, and `override` on virtual overrides in C++.
+- Put `const`, `constexpr`, `consteval`, and `constinit` before the type. Prefer `const unsigned` to `unsigned const`. When both `const` and `constexpr` appear, write `const constexpr`. Keep a pointer's own `const` after `*`, as in `int* const p` and `const int* const p`.
 - No `using namespace` in headers. Constructors callable with one argument are `explicit`. Include the headers you use.
 - Do not reorder includes. Configuration macros sit immediately above the header that reads them.
 
