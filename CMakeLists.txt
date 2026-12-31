@@ -12,14 +12,9 @@ project(Intel_Decimal_Floating_Point_Math LANGUAGES C CXX)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-# Set required C standard which will cause appropriate compile flags per generator
-if ((CMAKE_C_COMPILER_ID STREQUAL "MSVC") OR (CMAKE_C_COMPILER_ID STREQUAL "Clang"))
-    set(CMAKE_C_STANDARD 17)
-    set(CMAKE_CXX_STANDARD 17)
-else()
-    set(CMAKE_C_STANDARD 23)
-    set(CMAKE_CXX_STANDARD 23)
-endif()
+# Set required C/C++ standards so CMake emits the matching compiler flags.
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
